@@ -1,0 +1,30 @@
+﻿# Standard C#/ASP.NET Core .gitignore content
+# Binaries
+[Dd]ebug/
+[Rr]elease/
+**/bin/
+**/obj/
+**/*.pdb
+**/*.suo
+**/*.user
+**/*.userosscache
+**/*.sln.docstates
+
+# Packages
+**/packages/
+**/node_modules/
+/client/dist/
+
+# Entity Framework Core migrations and database files
+appsettings.Development.json
+appsettings.Local.json
+*.db
+*.mdf
+*.ldf
+
+# Visual Studio/Rider files
+.vs/
+.idea/
+
+# Custom Exclusions (CRITICAL FOR SECURITY)
+appsettings.json

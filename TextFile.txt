@@ -1,0 +1,12 @@
+﻿
+//{
+//		"Username": "Admin User",
+//		"Password": "password123"
+//}
+
+2) run this on login api 
+
+3) then copy the token and past in swagger authrise 
+ Bearer <token>
+
+ after that test other api of post, put, delet
